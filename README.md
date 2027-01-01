@@ -38,9 +38,15 @@
 
 - 扫描出的缺口是「关卡代码 + 缺哪一档」：普通没三星（`normal`）、突袭/磨难没过（`raid`/`extra`）。
   例如：`EP06 6-14 突袭`、`WB-EX-2 突袭`、`H9-1 普通`。
-- **MAA（MaaAssistantArknights）** 自带「自动抄作业（Copilot）」：支持导入 **Copilot 作业 JSON**。
-  可以按缺口关卡去 **PRTS 作业站 https://prts.plus**（或明日方舟一图流、ArkRec 等）搜对应作业，
-  下载 JSON → MAA「自动抄作业」→ 导入 → 让它自动按作业打。
+- **MAA（MaaAssistantArknights）**：https://github.com/MaaAssistantArknights/MaaAssistantArknights
+  （Releases、文档都在这里）——它自带「自动抄作业（Copilot）」，支持导入 **Copilot 作业 JSON**。
+  - Copilot 战斗流程协议文档：
+    https://github.com/MaaAssistantArknights/MaaAssistantArknights/blob/master/docs/zh-cn/protocol/copilot-schema.md
+  - 作业来源：**PRTS 作业站** https://prts.plus ·
+    **明日方舟一图流** https://ark.yituliu.cn/ ·
+    干员-作业匹配 https://ark.yituliu.cn/tools/operator-zoot-matcher ·
+    **ArkRec** https://www.arkrec.com/
+  - 按缺口关卡搜对应作业 → 下载 JSON → MAA「自动抄作业」→ 导入 → 让它自动按作业打
 - 也可以把缺口清单丢给 **MAA 的接口 / 定时任务**，逐关排队打。
 - 计划（还没实现）：
   - 一个 `gap_export.py`：把 `panels_*.json` / `observations.json` 汇总成
